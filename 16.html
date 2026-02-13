@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>Data Siswa</h3>
+
+    <input type="text" id="nama" placeholder="Masukkan Nama">
+    <input type="number" id="umur" placeholder="Masukkan Umur">
+    <input type="text" id="jurusan" placeholder="Masukkan Jurusan">
+    <input type="number" id="nilai" placeholder="Masukkan Nilai">
+    <button onclick="" id="tambah">Tambah</button>
+      <br>
+
+    <table border="1" width="100%">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Umur</th>
+          <th>Jurusan</th>
+          <th>Nilai</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tdata"></tbody>
+    </table>
+  </body>
+  <script>
+    const siswa = [
+          {
+              nama: "Wawan",
+              umur: 27,
+              jurusan: "web",
+              nilai: 60,
+          },
+          {
+              nama: "Budi",
+              umur: 20,
+              jurusan: "web",
+              nilai: 80,
+          },
+          {
+              nama: "Bambang",
+              umur: 27,
+              jurusan: "web",
+              nilai: 100,
+          },
+          {
+            nama : 'Rudi',
+            umur: 27
+            jurusan: "web",
+            nilai: 80
+          }
+      ];
+
+    //   function: menghindari kode blok yang sama, dan bisa di panggil berulang ulang
+    function tampilkanSiswa(){
+        const tdata = document.getElementById('tdata');
+
+        tdata.innerHTML += "";
+        siswa.forEach(function(item){
+            tdata.innerHTML = `
+            <tr>
+                <td>${item.nama}</td>
+                <td>${item.umur}</td>
+                <td>${item.jurusan}</td>
+                <td>${item.nilai}</td>
+                <td><button>Hapus</button></td>
+            </tr>
+        `
+        });
+    }
+
+    const tambahSiswa = () => {
+      const nama = document.getElementById('nama').value;
+      const jurusan = document.getElementById('jurusan')value;
+      const umur = document.getElementById('umur') value;
+      const nilai = document.getElementById('nilai').value;
+
+      siswa.push({
+        nama: nama,
+        jurusan: jurusan,
+        umur: umur,
+        nilai: nilai,
+      });
+
+      tampilkanSiswa();
+    }
+
+    document.getElementById('tambah').addEventListener('click', tambahSiswa);
+
+    tampilkanSiswa;
+  </script>
+</html>

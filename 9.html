@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quis ke 2</title>
+  </head>
+  <body>
+    <!-- 
+        Buatlah Sistem Passing grade 
+        Siswa dinyatakan lulus ketika memenuhi semua syarat sebagai berikut
+        1. Nilai teori 75
+        2. Nilai Praktek Mininmal 80
+        3. Kehadiran minimal 90%
+        4. Tidak memiliki pelanggaran berat : true / false
+
+        Ketentuan 
+        Jika rata-rata > 90 maka lulus dengan predikat sangat baik
+        rata-rata > 85 Lulus dengan predikat baik 
+        Selain itu lulus
+
+        Kehadiran kurang dari 90% Tidak lulus (kehadiran kurang)
+        Nilai teori kurang dari 75 tidak lulus (teori kurang)
+        Nilai praktek kurang dari 80 tidak lulus (praktek kurang)
+        Jika ada pelanggaran berat tidak lulus (Pelanggaran Displin)
+
+        output
+        Nama : Muhammad Jawaadul Hilmy
+        Rata-rata : 81.5
+        Status : Lulus
+
+        (nilaiTeori + nilaiPraktek) /2
+    -->
+
+    <script>
+      let nama = "Hilmy"
+      let Nilateori =75;
+      let NilaiPraktek =80;
+      let NilaiKehadiran =90;
+      let Pelanggaranberat = false;
+      let RataRata = (nilaiTeori + nilaiPraktek) /2
+      let Status;
+      let Predikat;
+
+      if (NilaiTeori <75) {
+        status = "Tidak Lulus (Teori kurang)";
+      } else if (NilaiPraktek <80) {
+        status = "Tidak Lulus (Praktek Kurang)";
+      } else if (NilaiKehadiran <90) {
+        status = "Kehadirang kurang dari 90% tidak lulus (Kehadirang Kurang)"
+      } else if (Pelanggaran == true) {
+        status = "Pelanggaran Disiplin";
+      }
+    else {
+        status = "Lulus";
+
+        if (mean > 90) {
+            Predikat = "Baik Sekali";
+        } else if (mean > 85); {
+            Predikat = "Baik";
+        } else if (mean > 80) {
+            Predikat = "cukup";
+        } else {
+            predikat = "Tidak Lulus";
+        }
+    }
+      console.log()
+    </script>
+  </body>
+</html>

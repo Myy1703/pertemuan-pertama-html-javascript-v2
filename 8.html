@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quis</title>
+</head>
+<body>
+    <!-- Kota ; Jakarta, bandung, Surabaya
+    Tarif per kg berbeda tiap kota
+    soal : Hitung Total ongkir 
+    Jakarta, 10 kg 100.00
+    
+    output : Total ongkir : Rp.100.000
+    -->
+    
+
+    <script>
+        let kota = 'Jakarta';
+        let tarif 
+        let berat = 3 
+
+        if(kota == 'Jakarta') {
+            tarif = 10000
+        }else if(kota == 'Jakarta') {
+            tarif = 20000
+        }else if(kota == 'Bandung') {
+            tarif = 25000
+        }else if(kota == 'Surabaya') {
+            tarif = 30000
+        }else {
+            console.log('kota tidak ada')
+        }
+        const total_ongkir = tarif * berat;
+        // let ongkir = tarif * berat
+        console.log(`Total Ongkir : ${total_ongkir}`);
+    </script>
+</body>
+</html>

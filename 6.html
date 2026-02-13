@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar JavaScript</title>
+</head>
+<body>
+    <script>
+        // Variabel : Sebuah wadah yang bisa menampung apa saja
+        // let : tidak bisa redeclare variable, var, const;
+        // const (seperti konstanta dalam matematika) adalah variable yang memiliki nilai atau value tetap tidak bisa diberubah atau ditumpuk
+        // let adalah variable yang nilai atau value nya tidak bisa double, duplikat atau di copy
+        // jika let berupa data integer tidak perlu menggunakan "" , jika data berupa string gunakan ""
+        const nama = "Muhammad Jawaadul Hilmy";
+        // Nama = "Hilmy";
+        let hp = "081218396526";
+        hp = "081218396526"
+        var alamat = "Jaksel";
+        var alamat = "Jaksel";
+
+        // $nama
+        // {}:  object , []; array
+        const peserta = {
+            nama: "Myy"
+        };
+        // immutable 
+        const pesertaBaru = {
+            ...peserta,
+            nama: "wawan"
+        }
+        const pesertaBaru.alamat = "Jaksel";
+        console.log(pesertaBaru); //{nama: wawan, nama:budi}
+        // peserta.nama = "Hilmy";
+        // console.log(peserta.nama);
+
+        document.write("Tes kami sedang belajar JavaScript");
+        console.log("alamat :", alamat);
+        console.log(hp)
+        console.log(nama)
+    </script>
+</body>
+</html>

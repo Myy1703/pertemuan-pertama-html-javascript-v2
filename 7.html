@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe Data</title>
+</head>
+<body>
+    <!-- "" '': string -->
+     <script>
+        const nama_depan ="Myy";
+        const nama_belakang ="Hilmy"
+        // ``: template literal
+        //interpolation: ${}
+        let nama = "Myy";
+        let alamat = "Jaksel";
+        let pesan = `Halo ${nama},  tinggal di ${alamat} yahh.`;
+        let angka1 = 1;
+        let angka2 = 2;
+
+        let a = 5;
+        a+= 10;
+        console.log(a);
+
+        let username = "admin";
+        let password = "admin";
+        //==, === nilai + tipe data, !=: tidak sama dengan, !==
+        //>, <, >=, <=
+
+        if(username == "admin"){
+            console.log("iyaa bener");
+        }
+
+        console.log(5 === "5");  //false
+        console.log(5 > 10);
+        console.log(5 < 10);
+
+        if (username == "admin" && password == "admin"){
+            console.log("anda berhasil login")
+        }else{
+            console.log('login gagal');
+        }
+
+        //operator ternary : short if
+        let umur = 20;
+        let status = umur >=20 ? 'Dewasa' : 'Anak-Anak';
+        // kondisi ? nilaiTrueJika : nilaiFalseJika;`
+        console.log(status);
+
+        switch(username){
+            case "admin":
+                console.log("Iyaa itu admin");
+                break;
+            default:
+            console.log("Bukan admin"); 
+        }
+
+        // switch (key) {
+        //     case value:
+                
+        //         break;
+        
+        //     default:
+        //         break;
+        // }
+
+
+        console.log("Hasilnya adalah angka", angka1 + angka2);
+        console.log(`Hasilnya adalah angka, ${angka1 + angka2}`);
+        console.log(nama_depan + " " + nama_belakang);
+        console.log(pesan)
+        // + " " + untuk menunjukkan spasi
+
+        console.log(`Hasil Perkalian dari 10 * 10 adalah : ${10 * 10}`);
+     </script>
+</body>
+</html>
