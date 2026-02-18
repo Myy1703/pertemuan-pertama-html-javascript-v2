@@ -8,16 +8,17 @@
   <body>
     <h3>Data Siswa</h3>
 
-    <input type="text" id="nama" placeholder="Masukkan Nama">
-    <input type="number" id="umur" placeholder="Masukkan Umur">
-    <input type="text" id="jurusan" placeholder="Masukkan Jurusan">
-    <input type="number" id="nilai" placeholder="Masukkan Nilai">
+    <input type="text" id="nama" placeholder="Masukkan Nama" />
+    <input type="number" id="umur" placeholder="Masukkan Umur" />
+    <input type="text" id="jurusan" placeholder="Masukkan Jurusan" />
+    <input type="number" id="nilai" placeholder="Masukkan Nilai" />
     <button onclick="" id="tambah">Tambah</button>
-      <br>
+    <br />
 
     <table border="1" width="100%">
       <thead>
         <tr>
+          <th>Id</th>
           <th>Nama</th>
           <th>Umur</th>
           <th>Jurusan</th>
@@ -31,24 +32,28 @@
   <script>
     const siswa = [
           {
+              id= 1,
               nama: "Wawan",
               umur: 27,
               jurusan: "web",
               nilai: 60,
           },
           {
+              id= 2,
               nama: "Budi",
               umur: 20,
               jurusan: "web",
               nilai: 80,
           },
           {
+              id= 3,
               nama: "Bambang",
               umur: 27,
               jurusan: "web",
               nilai: 100,
           },
           {
+            id= 4,
             nama : 'Rudi',
             umur: 27
             jurusan: "web",
@@ -64,11 +69,12 @@
         siswa.forEach(function(item){
             tdata.innerHTML = `
             <tr>
+                <td>${item.id}</tr>
                 <td>${item.nama}</td>
                 <td>${item.umur}</td>
                 <td>${item.jurusan}</td>
                 <td>${item.nilai}</td>
-                <td><button>Hapus</button></td>
+                <td><button onclick= 'removeSiswa${}'>Hapus</button></td>
             </tr>
         `
         });
@@ -81,6 +87,7 @@
       const nilai = document.getElementById('nilai').value;
 
       siswa.push({
+        id: siswa.length + 1,
         nama: nama,
         jurusan: jurusan,
         umur: umur,
@@ -89,7 +96,12 @@
 
       tampilkanSiswa();
     }
+    
+    const removeSiswa = () => {
+      const index = siswa.findIndex(item => item.id === id);
+      siswa.splice(index, 1);
 
+    }
     document.getElementById('tambah').addEventListener('click', tambahSiswa);
 
     tampilkanSiswa;
